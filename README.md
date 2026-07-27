@@ -97,6 +97,18 @@
 
 ###
 
+<div data-importer="techs" align="left">
+  <img src="https://img.shields.io/badge/GSAP-0ae448?style=for-the-badge&logo=greensock&logoColor=000000" height="25" alt="gsap badge"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" height="25" alt="framer motion badge"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" height="25" alt="material ui badge"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=tanstackquery&logoColor=white" height="25" alt="tanstack query badge"  />
+</div>
+
+###
+
 <h2 data-importer="text" align="left">Backend & Databases:</h2>
 
 ###
@@ -151,6 +163,16 @@
 
 ###
 
+<div data-importer="techs" align="left">
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" height="30" alt="cursor logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=claude&logoColor=white" height="30" alt="claude logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Claude%20Code-111827?style=for-the-badge&logo=claudecode&logoColor=white" height="30" alt="claude code logo"  />
+</div>
+
+###
+
 <h2 data-importer="text" align="left">Creative Tools:</h2>
 
 ###
@@ -169,6 +191,8 @@
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
+   <img width="12" />
+  <img src="https://cdn.simpleicons.org/framer" height="30" alt="framer logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/sketch/F7B500" height="30" alt="sketch logo"  />
 </div>

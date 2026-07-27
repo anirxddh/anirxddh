@@ -119,6 +119,8 @@
   <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge" height="25" alt="express logo"  />
   <img width="12" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="25" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=openapiinitiative&logoColor=white" height="25" alt="rest api badge"  />
 </div>
 
 ###
@@ -182,16 +184,19 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ps" height="30" alt="adobephotoshop logo"  />
   <img width="12" />
+  <img src="icons/Adobe_Photoshop_Lightroom_CC_logo.svg" height="30" alt="lightroom classic logo"  />
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=pr" height="30" alt="adobepremierepro logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=ae" height="30" alt="adobeaftereffects logo"  />
+  <img width="12" />
 </div>
 
 ###
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-   <img width="12" />
+  <img width="12" />
   <img src="https://cdn.simpleicons.org/framer" height="30" alt="framer logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/sketch/F7B500" height="30" alt="sketch logo"  />

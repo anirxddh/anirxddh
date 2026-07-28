@@ -47,7 +47,7 @@
 
 <br clear="both">
 
-<p data-importer="text" align="center">Nier .gif from Artist Dkasane -https://www.tumblr.com/dkasane</p>
+<p data-importer="text" align="center">NieR Automata/Replicant (.gif) from artist: Dkasane - https://www.tumblr.com/dkasane</p>
 
 ###
 

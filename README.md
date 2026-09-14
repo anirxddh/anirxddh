@@ -223,10 +223,8 @@
 - **Dribble**: [Aniruddha Dey](https://dribbble.com/anirxddh)
 - **Portfolio Website** - Coming Soon! 👀
 
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=anirxddh.anirxddh&right_color=darkslateblue&left_text=Just%20Looking%20Around%20Counter!"  />
+### 
+<div align="center">
+  --- X --- X --- X ---
 </div>
-
 ###

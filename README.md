@@ -199,7 +199,6 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/framer" height="30" alt="framer logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/sketch/F7B500" height="30" alt="sketch logo"  />
 </div>
 
 ###

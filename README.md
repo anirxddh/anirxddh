@@ -216,7 +216,7 @@
 <p data-importer="text" align="left">I have been working as a Freelance developer and artist for 4+ years and have been quite active recently after I started my university studies. <br><br>Earlier I have taken a lot of client projects on a commission basis and fulfilled them with happy smiles on the clients! I am open to internships, contractual - basis, full time or other freelance opportunities!<br><br>My Time Zone is +5:30 IST. <br><br>Find me on the socials!<br>Feel free to support me on the respective platforms, most of them are still a work in progress for uploading and building Portfolio :D.</p>
 
 - **GitHub**: [@anirxddh](https://github.com/anirxddh)
-- **LinkedIn**: [Aniruddha Dey](https://www.linkedin.com/in/aniruddha-dey/)
+- **LinkedIn**: [Aniruddha Dey](https://www.linkedin.com/in/anirxddh/)
 - **X**: [Aniruddha Dey](https://x.com/anirxddh)
 - **Behance**: [Aniruddha Dey](https://www.behance.net/anirxddh)
 - **Dribble**: [Aniruddha Dey](https://dribbble.com/anirxddh)

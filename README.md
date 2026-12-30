@@ -2,7 +2,7 @@
 
 ###
 
-<h3 data-importer="text" align="center">Full Stack Developer and Multi - disciplinary Graphic/Motion Artist.</h3>
+<h3 data-importer="text" align="center">An engineer who designs.</h3>
 
 ###
 
